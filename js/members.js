@@ -6,6 +6,12 @@ const membersData = [
     "section": "STB"
   },
   {
+    "name": "Ms. Sasmita Padhy",
+    "role": "Faculty Advisor",
+    "photo": "assets/committi_members/sasmita_padhy.jpg",
+    "section": "STB"
+  },
+  {
     "name": "Swayansu Dash",
     "role": "Chair",
     "photo": "assets/committi_members/swayansu_dash.jpg",
@@ -81,5 +87,33 @@ const membersData = [
     "photo": "assets/committi_members/chair_person.png",
     "linkedin": "https://www.linkedin.com/in/spandana-behera",
     "section": "EDS"
+  },
+  {
+    "name": "Rubina Acharya",
+    "role": "Chair, WIE",
+    "photo": "assets/committi_members/rubina_acharya.png",
+    "linkedin": "https://www.linkedin.com/in/rubina-a-405434245?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    "section": "WIE"
+  },
+  {
+    "name": "Soumya Sanjana Behera",
+    "role": "Vice Chair, WIE",
+    "photo": "assets/committi_members/soumya_sanjana_behera.jpg",
+    "linkedin": "https://www.linkedin.com/in/soumya-sanjana-behera-932ab6330",
+    "section": "WIE"
+  },
+  {
+    "name": "Jyotirmayee Patnaik",
+    "role": "Secretary, WIE",
+    "photo": "assets/committi_members/jyotirmayee_patnaik.jpg",
+    "linkedin": "https://www.linkedin.com/in/jyotirmayee-patnaik-606a65295",
+    "section": "WIE"
+  },
+  {
+    "name": "Sanchita Bisoyi",
+    "role": "Treasurer, WIE",
+    "photo": "assets/committi_members/sanchita_bisoyi.jpg",
+    "linkedin": "https://www.linkedin.com/in/sanchita-bisoyi-98474a423",
+    "section": "WIE"
   },
   ];
